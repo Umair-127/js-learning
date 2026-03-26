@@ -1,0 +1,2 @@
+# js-learning
+STARTING THE JOURNEY TO LEARN JS
